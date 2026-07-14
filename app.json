@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "SwipeClean",
+    "slug": "swipeclean",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "swipeclean",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "icon": "./assets/expo.icon",
+      "bundleIdentifier": "com.swipeclean.app",
+      "supportsTablet": false
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#208AEF",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 76
+        }
+      ],
+      "expo-sqlite",
+      "expo-video",
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "SwipeClean needs full photo library access to help you review and clean up your photos. Everything stays on your device.",
+          "savePhotosPermission": "SwipeClean needs full photo library access to help you review and clean up your photos. Everything stays on your device."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
